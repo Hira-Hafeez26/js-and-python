@@ -1,0 +1,19 @@
+body{
+    font-family:poppins, sans-serif;
+}
+body{
+    background-image: url(valerialu-cherry-blossoms-6153384.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+h1,h3,h5{
+    color: red darked;
+    font-family: 'Courier New',Courier,monospace;
+    font-size:40px;
+}
+h2,h4,h6{
+    color:darkgreen;
+    font-family: 'Courier New',Courier, monospace;
+    font-size: 40px;
+}
